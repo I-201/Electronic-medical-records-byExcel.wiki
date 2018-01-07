@@ -1,1 +1,1 @@
-![]("C:\work\Electronic-medical-records-byExcel.wiki\images\Electronic-medical-records.gif")
+![]("https://github.com/I-201/Electronic-medical-records-byExcel/wiki/images/Electronic-medical-records.gif")
