@@ -1,0 +1,1 @@
+![]("C:\work\Electronic-medical-records-byExcel.wiki\images\Electronic-medical-records.gif")
