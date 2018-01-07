@@ -1,1 +1,1 @@
-![]("https://github.com/I-201/Electronic-medical-records-byExcel/wiki/images/Electronic-medical-records.gif")
+![画像テスト]("https://github.com/I-201/Electronic-medical-records-byExcel/wiki/images/Electronic-medical-records.gif")
